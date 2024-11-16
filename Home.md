@@ -1,0 +1,15 @@
+## Xmas list Jose
+| | Description | price |
+|-|-|-|
+| |[TrueClassic tees ](https://www.trueclassictees.com/collections/sale/products/autumn-harvest-classic-crew-3-pack-1)|$59.99| 
+| |[iPhone stand ](https://www.apple.com/shop/product/HPE72ZM/A/elevation-lab-gostand-adjustable-stand-for-iphone?fnode=c9bc388a640496c637bb36042f046ccc64c8e084bcf95a760913b97cb603609cfebc76804feb0d350a19438a609c41a8fce1fdaefa986daeb0cabdababd44b12a3d77ecc0b49377d86c7be7e4e1c8fadebe8fee6c0bbb8d4e2865deadcb2e22d)|$19.95| 
+|♥️ |[ iPhone/apple Watch charging station ](https://www.amazon.com/Intoval-Charging-Wireless-Magnetic-AirPods/dp/B0CTCM6J4L/ref=sxin_17_sbv_search_btf?content-id=amzn1.sym.7032aefd-3c59-4a1e-aaf4-8d3a944207a4%3Aamzn1.sym.7032aefd-3c59-4a1e-aaf4-8d3a944207a4&crid=55MDO11XX3S1&cv_ct_cx=iphone%2Bapple%2Bwatch%2Bcharging%2Bstation&dib=eyJ2IjoiMSJ9.3X8iArd5a1W4ulzeINQ3pg.ClWRMFiU-_vPPrbKvxxQfQhLk9ffho-UqFIxaFLhK94&dib_tag=se&keywords=iphone%2Bapple%2Bwatch%2Bcharging%2Bstation&pd_rd_i=B0CTCL1BS2&pd_rd_r=2d785839-396a-415e-8634-aae6ea5bd671&pd_rd_w=6JGtm&pd_rd_wg=P7wyl&pf_rd_p=7032aefd-3c59-4a1e-aaf4-8d3a944207a4&pf_rd_r=SCHFMVK2HAAEVSW5FKKJ&qid=1731643429&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=iphone%2Bapple%2Bwatch%2Caps%2C141&sr=1-1-5190daf0-67e3-427c-bea6-c72c1df98776&th=1)|$59.99| 
+| |[Carbon Fiber Composite Digital Caliper ](https://www.woodcraft.com/products/woodriver-carbon-fiber-composite-digital-caliper)|$18.99| 
+|♥️ |[Japanese saw ](https://www.woodcraft.com/products/razorsaw-9-1-2-double-edge-ryoba-razorsaw-for-hardwoods)|$54.99 | 
+| |[Utility Chisel Set - 4 Piece ](https://www.woodcraft.com/products/woodriver-utility-chisel-set-4-piece)|$43.99| 
+| |[Hullo pillow ](https://www.amazon.com/Hullo-Buckwheat-Pillow-Standard-Size/dp/B01DJG7T9G/ref=asc_df_B01DJG7T9G?mcid=6740591954bb3dda964b544b81c99452&tag=hyprod-20&linkCode=df0&hvadid=693769995764&hvpos=&hvnetw=g&hvrand=5204472869989036495&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9013114&hvtargid=pla-302767051385&th=1)|$129.99| 
+| |[Alchitry Au FPGA ](https://www.sparkfun.com/products/16527) |$109.95| 
+| |[Raspberry pi Zero WH ](https://www.amazon.com/Raspberry-Pi-Zero-Quad-Core-Bluetooth/dp/B0DKKXS4RV/ref=sr_1_11?dib=eyJ2IjoiMSJ9.jIjX1AzRiKQmJdV_WZ8u4F5tl76Im6rfzC1E_LnO6s2h5brrf8HjM1no4NL90N92vmYyQVmUW5s1gKItqpRcDxPdGAxXgOxLkthKF1WLQnYtGJrCSatcb6Wq5Sd6OQ3lOG8ZEmGvwTFMBeO8CxPQxhNMs4yYkmbBtS88jVg8j2_YeIwesnnma7gPQU2w4fZR8z5x0ZUog7f-Kh4033CTdBxyD0LYngAfsyPl0xDFhAs.IQ0oKasSeRIsYHCALQyXj-4Dde1BX1Ky3aTc4tSlV_Y&dib_tag=se&keywords=raspberry%2Bpi%2Bmicro&qid=1731645240&sr=8-11&th=1)|$26.99| 
+|♥️ |[Raspberry pi micro 2 ](https://www.amazon.com/Raspberry-Pi-Pico-RP2040-microcontroller/dp/B092S2KCV2/ref=sr_1_1?dib=eyJ2IjoiMSJ9.jIjX1AzRiKQmJdV_WZ8u4F5tl76Im6rfzC1E_LnO6s2h5brrf8HjM1no4NL90N92vmYyQVmUW5s1gKItqpRcDxPdGAxXgOxLkthKF1WLQnYtGJrCSatcb6Wq5Sd6OQ3lOG8ZEmGvwTFMBeO8CxPQxhNMs4yYkmbBtS88jVg8j2_YeIwesnnma7gPQU2w4fZR8z5x0ZUog7f-Kh4033CTdBxyD0LYngAfsyPl0xDFhAs.IQ0oKasSeRIsYHCALQyXj-4Dde1BX1Ky3aTc4tSlV_Y&dib_tag=se&keywords=raspberry+pi+micro&qid=1731645240&sr=8-1)|$12.50| 
+|♥️|[Playdate/with purple cover? ](https://play.date/shop/)|$199/$219?| 
+
