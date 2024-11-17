@@ -12,4 +12,4 @@
 | |[Raspberry pi Zero WH ](https://www.amazon.com/Raspberry-Pi-Zero-Quad-Core-Bluetooth/dp/B0DKKXS4RV/ref=sr_1_11?dib=eyJ2IjoiMSJ9.jIjX1AzRiKQmJdV_WZ8u4F5tl76Im6rfzC1E_LnO6s2h5brrf8HjM1no4NL90N92vmYyQVmUW5s1gKItqpRcDxPdGAxXgOxLkthKF1WLQnYtGJrCSatcb6Wq5Sd6OQ3lOG8ZEmGvwTFMBeO8CxPQxhNMs4yYkmbBtS88jVg8j2_YeIwesnnma7gPQU2w4fZR8z5x0ZUog7f-Kh4033CTdBxyD0LYngAfsyPl0xDFhAs.IQ0oKasSeRIsYHCALQyXj-4Dde1BX1Ky3aTc4tSlV_Y&dib_tag=se&keywords=raspberry%2Bpi%2Bmicro&qid=1731645240&sr=8-11&th=1)|$26.99| 
 |♥️ |[Raspberry pi micro 2 ](https://www.amazon.com/Raspberry-Pi-Pico-RP2040-microcontroller/dp/B092S2KCV2/ref=sr_1_1?dib=eyJ2IjoiMSJ9.jIjX1AzRiKQmJdV_WZ8u4F5tl76Im6rfzC1E_LnO6s2h5brrf8HjM1no4NL90N92vmYyQVmUW5s1gKItqpRcDxPdGAxXgOxLkthKF1WLQnYtGJrCSatcb6Wq5Sd6OQ3lOG8ZEmGvwTFMBeO8CxPQxhNMs4yYkmbBtS88jVg8j2_YeIwesnnma7gPQU2w4fZR8z5x0ZUog7f-Kh4033CTdBxyD0LYngAfsyPl0xDFhAs.IQ0oKasSeRIsYHCALQyXj-4Dde1BX1Ky3aTc4tSlV_Y&dib_tag=se&keywords=raspberry+pi+micro&qid=1731645240&sr=8-1)|$12.50| 
 |♥️|[Playdate/with purple cover? ](https://play.date/shop/)|$199/$219?| 
-
+|♥️|[TruSander Block make sure to get 120 grit!!](https://duragrit.com/home.php)|$38.23|
